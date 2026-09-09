@@ -26,9 +26,12 @@ public class Video implements AcoesVideo{
     }
 
     public void setAvaliacao(int avaliacao) {
-        int nova;
-        nova = (int) ((this.avaliacao + avaliacao)/this.views);
-        this.avaliacao = nova;
+        if (this.views == 0) {
+            this.avaliacao = avaliacao;
+        } else {
+            int nova = (int) ((this.avaliacao + avaliacao) / this.views);
+            this.avaliacao = nova;
+        }
     }
 
     public int getViews() {

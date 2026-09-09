@@ -26,6 +26,7 @@ public class Visualizacao {
         }else {
             tot = 10;
         }
+        this.filme.setAvaliacao(tot);
     }
 
     public Gafanhoto getEspectador() {

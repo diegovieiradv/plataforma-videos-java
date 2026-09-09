@@ -25,6 +25,11 @@ public class Gafanhoto extends Pessoa{
     }
 
     @Override
+    public void ganharExp() {
+        this.setExperiencia(this.getExperiencia() + 0.5f);
+    }
+
+    @Override
     public String toString() {
         return "Gafanhoto{" + super.toString() +
                 "\nlogin='" + login + '\'' +

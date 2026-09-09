@@ -2,7 +2,7 @@ public abstract class Pessoa {
     protected String nome;
     protected int idade;
     protected String sexo;
-    protected float experiencia;
+    private float experiencia;
 
     public Pessoa(String nome, int idade, String sexo) {
         this.nome = nome;
@@ -11,9 +11,7 @@ public abstract class Pessoa {
         this.experiencia = 0;
     }
 
-    public void ganharExp() {
-
-    }
+    public abstract void ganharExp();
 
     public String getNome() {
         return nome;
